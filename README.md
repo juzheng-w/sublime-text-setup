@@ -1,8 +1,8 @@
-# Sublime Text 4 日常编辑环境
+# Sublime Text 优化使用环境
 
-Windows 上一键装好 Sublime Text 4 日常编辑环境：中文界面、JSON/SQL 格式化、日志高亮、Markdown 预览。
+这是 Windows 上的 Sublime Text 4 优化使用环境。相对系统刚装好的 Sublime，补上这些常用能力：中文界面、JSON/SQL 格式化、日志高亮、Markdown 预览。
 
-本机只需先装 Sublime Text 4。别人拿到仓库后，不用看脚本细节，按下面做即可。
+别人拿到后不用看脚本：先装 Sublime Text 4，再双击 `安装.bat` 即可。
 
 ## 这次优化了什么
 
@@ -65,8 +65,8 @@ Windows 上一键装好 Sublime Text 4 日常编辑环境：中文界面、JSON/
 如果电脑已经有 Git，也可以：
 
 ```bash
-git clone https://github.com/juzheng-w/sublime-java-setup.git
-cd sublime-java-setup
+git clone https://github.com/juzheng-w/sublime-text-setup.git
+cd sublime-text-setup
 ```
 
 然后再双击 `安装.bat`。

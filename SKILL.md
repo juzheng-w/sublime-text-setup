@@ -1,18 +1,18 @@
 ---
-name: sublime-java-setup
+name: sublime-text-setup
 description: >-
-  把 Windows 上的 Sublime Text 4 配成日常编辑环境：中文界面（ChineseLocalizations）、
+  把 Windows 上的 Sublime Text 4 配成优化使用环境：中文界面（ChineseLocalizations）、
   JSON/SQL 格式化（Pretty JSON、SqlBeautifier）、日志高亮、Markdown 预览（MarkdownPreview）。
-  适用于用户说换电脑、重装 Sublime、安装 Sublime 插件、JSON 格式化、中文界面、
-  日志高亮、预览 Markdown、按 sublime-java-setup 改造时。
+  适用于用户说换电脑、重装 Sublime、安装 Sublime 插件、优化 Sublime、JSON 格式化、中文界面、
+  日志高亮、预览 Markdown、按 sublime-text-setup 改造时。
   安装只需先装好 Sublime Text 4。
 ---
 
-# Sublime Text 4 日常编辑环境
+# Sublime Text 优化使用环境
 
-换电脑或重装后，按本 skill 把 Sublime Text 4 恢复成同一套配置。优先执行脚本，不要凭记忆手装。
+换电脑或重装后，按本 skill 把 Sublime Text 4 恢复成同一套优化配置。优先执行脚本，不要凭记忆手装。
 
-公开仓库是 `https://github.com/juzheng-w/sublime-java-setup`。给别人用时，让对方看 [README.md](README.md) 并双击 `安装.bat`。不要让对方分别阅读规范、参考和脚本。
+公开仓库是 `https://github.com/juzheng-w/sublime-text-setup`。给别人用时，让对方看 [README.md](README.md) 并双击 `安装.bat`。不要让对方分别阅读规范、参考和脚本。
 
 ## 先看这个
 
@@ -54,11 +54,11 @@ powershell -NoProfile -ExecutionPolicy Bypass -File scripts/verify.ps1
 
 ## 换电脑怎么带
 
-把整个 `sublime-java-setup` 目录拷到新电脑的个人技能目录，例如：
+把整个 `sublime-text-setup` 目录拷到新电脑的个人技能目录，例如：
 
-- `~/.cursor/skills/sublime-java-setup`
-- `~/.claude/skills/sublime-java-setup`
-- `~/.agents/skills/sublime-java-setup`
+- `~/.cursor/skills/sublime-text-setup`
+- `~/.claude/skills/sublime-text-setup`
+- `~/.agents/skills/sublime-text-setup`
 
 同一台 Windows 只想最快搬家时，也可以直接复制 `%APPDATA%\Sublime Text` 下的 `Packages`、`Installed Packages`、`Lib`。跨版本或插件 Python 变了，仍以本 skill 重装为准。
 
