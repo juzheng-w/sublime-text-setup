@@ -1,10 +1,6 @@
-# Sublime Text 4（Java 后端日常用）
+# Sublime Text 4 日常编辑环境
 
-给 Windows 上写 Java 后端用的 Sublime Text 4 配置。
-
-和 Java 直接有关的是：`.java` 高亮、日志里的 Java 堆栈高亮、`pom.xml` / MyBatis XML 提示。中文界面、JSON/SQL 格式化、Markdown 预览是日常编辑能力，不专属于 Java。
-
-这不是 Java IDE。本机 JDK 低于 25 时不会装 Java 语言服务。
+Windows 上一键装好 Sublime Text 4 日常编辑环境：中文界面、JSON/SQL 格式化、日志高亮、Markdown 预览。
 
 本机只需先装 Sublime Text 4。别人拿到仓库后，不用看脚本细节，按下面做即可。
 
@@ -17,7 +13,7 @@
 | 中文界面 | `ChineseLocalizations` | 菜单变成中文，例如「文件(F)」 |
 | JSON 更好用 | `Pretty JSON` | 保存时自动美化；粘贴或打开压缩 JSON 会自动展开；右键可格式化或压缩 |
 | SQL 格式化 | `SqlBeautifier` | 右键「格式化 SQL」 |
-| 日志高亮 | 用户语法「日志」 | 打开 `.log` 后，ERROR、WARN、INFO、时间戳、Java 堆栈颜色不同 |
+| 日志高亮 | 用户语法「日志」 | 打开 `.log` 后，ERROR、WARN、INFO、时间戳、堆栈颜色不同 |
 | 代码高亮 | 自带，Dockerfile 用 `Dockerfile Syntax Highlighting` | Java、SQL、XML、YAML、Dockerfile 可直接识别 |
 | Markdown | `MarkdownPreview` | 可在浏览器预览；也可保存为同目录同名 HTML，保存后弹出完整路径 |
 | 中文输入 | `IMESupport` | 候选框跟随光标 |
@@ -79,7 +75,7 @@ cd sublime-java-setup
 
 - 中文菜单（`ChineseLocalizations`）
 - 右键：格式化 JSON、压缩 JSON（`Pretty JSON`）、格式化 SQL（`SqlBeautifier`）、预览 Markdown、保存为 HTML（`MarkdownPreview`）
-- 打开 `.log`、`.java`、`.sql` 会高亮
+- 打开 `.log`、`.sql` 会高亮
 - 打开 `.md` 后可预览，或保存为同目录同名 HTML
 
 | 快捷键 | 作用 |

@@ -1,15 +1,14 @@
 ---
 name: sublime-java-setup
 description: >-
-  把 Windows 上的 Sublime Text 4 配成 Java 后端日常编辑环境：Java 高亮、Java 日志堆栈、
-  pom.xml / MyBatis XML 提示；另有中文界面（ChineseLocalizations）、JSON/SQL 格式化
-  （Pretty JSON、SqlBeautifier）、Markdown 预览（MarkdownPreview）。
+  把 Windows 上的 Sublime Text 4 配成日常编辑环境：中文界面（ChineseLocalizations）、
+  JSON/SQL 格式化（Pretty JSON、SqlBeautifier）、日志高亮、Markdown 预览（MarkdownPreview）。
   适用于用户说换电脑、重装 Sublime、安装 Sublime 插件、JSON 格式化、中文界面、
   日志高亮、预览 Markdown、按 sublime-java-setup 改造时。
-  安装只需先装好 Sublime Text 4。这不是 Java IDE。
+  安装只需先装好 Sublime Text 4。
 ---
 
-# Sublime Text 4（Java 后端日常用）
+# Sublime Text 4 日常编辑环境
 
 换电脑或重装后，按本 skill 把 Sublime Text 4 恢复成同一套配置。优先执行脚本，不要凭记忆手装。
 
@@ -27,7 +26,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File scripts/verify.ps1
 
 安装使用 Windows 自带的 PowerShell 和 curl。
 
-3. 验证通过后再告诉用户：中文菜单、JSON 右键格式化、`.log` / `.sql` / `.java` 高亮是否可用。
+3. 验证通过后再告诉用户：中文菜单、JSON 右键格式化、`.log` / `.sql` 高亮是否可用。
 
 配置快照在 [files/User](files/User)。插件清单在 [files/packages.json](files/packages.json)。网络失败时的备用地址见 [reference.md](reference.md)。给人看的完整标准见 [规范.md](规范.md)。
 

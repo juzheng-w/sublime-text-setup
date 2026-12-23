@@ -1,6 +1,6 @@
 # Sublime 改造参考
 
-给 Windows 上写 Java 后端用的 Sublime Text 4 配置。和 Java 直接有关的是 `.java` 高亮、Java 日志堆栈、`pom.xml` / MyBatis XML（`LSP-lemminx`）。安装使用 Windows 自带的 PowerShell 和 curl。日常插件：`ChineseLocalizations`、`Pretty JSON`、`SqlBeautifier`、`MarkdownPreview`。日志高亮用用户语法「日志」，不要装 `Log Highlight`。
+Windows 上一键装好 Sublime Text 4 日常编辑环境：中文界面、JSON/SQL 格式化、日志高亮、Markdown 预览。安装使用 Windows 自带的 PowerShell 和 curl。主要插件：`ChineseLocalizations`、`Pretty JSON`、`SqlBeautifier`、`MarkdownPreview`。日志高亮用用户语法「日志」，不要装 `Log Highlight`。
 
 ## 目录
 
