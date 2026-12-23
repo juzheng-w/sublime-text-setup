@@ -1,0 +1,7 @@
+[
+    { "keys": ["ctrl+alt+j"], "command": "pretty_json" },
+    { "keys": ["ctrl+alt+m"], "command": "un_pretty_json" },
+    { "keys": ["ctrl+alt+t"], "command": "terminus_open", "args": { "cwd": "${file_path:${folder}}" } },
+    { "keys": ["ctrl+alt+p"], "command": "markdown_preview", "args": { "parser": "markdown", "target": "browser" } },
+    { "keys": ["ctrl+alt+s"], "command": "save_markdown_html" }
+]

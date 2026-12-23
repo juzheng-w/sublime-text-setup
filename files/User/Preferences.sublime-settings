@@ -1,0 +1,15 @@
+{
+    "font_size": 10,
+    "tab_size": 4,
+    "translate_tabs_to_spaces": true,
+    "word_wrap": false,
+    "ensure_newline_at_eof_on_save": true,
+    "trim_trailing_white_space_on_save": "all",
+    "highlight_line": true,
+    "show_encoding": true,
+    "default_encoding": "UTF-8",
+    "fallback_encoding": "GBK",
+    "file_icon_theme":
+    [
+    ],
+}

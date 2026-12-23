@@ -1,0 +1,48 @@
+%YAML 1.2
+---
+name: 日志
+scope: text.log
+file_extensions:
+  - log
+  - out
+  - err
+first_line_match: |-
+  (?x)
+  ^(?:
+    \d{4}-\d{2}-\d{2}[ T]\d{2}:\d{2}:\d{2} |
+    \d{2}:\d{2}:\d{2}[.,]\d+ |
+    \[(?:FATAL|ERROR|WARN|WARNING|INFO|DEBUG|TRACE)\] |
+    (?:FATAL|ERROR|WARN|WARNING|INFO|DEBUG|TRACE)\b
+  )
+
+contexts:
+  main:
+    - match: '\b(FATAL|SEVERE|ERROR)\b'
+      scope: markup.deleted.log
+    - match: '\b(WARN|WARNING)\b'
+      scope: markup.changed.log
+    - match: '\bINFO\b'
+      scope: markup.inserted.log
+    - match: '\b(DEBUG|TRACE|FINE|FINER|FINEST)\b'
+      scope: comment.log
+
+    - match: '\d{4}-\d{2}-\d{2}[ T]\d{2}:\d{2}:\d{2}(?:[.,]\d{1,6})?'
+      scope: constant.numeric.log
+    - match: '\b\d{2}:\d{2}:\d{2}(?:[.,]\d{1,6})?\b'
+      scope: constant.numeric.log
+
+    - match: '\b(?:Exception in thread|Caused by:)\b'
+      scope: invalid.illegal.log
+    - match: '\b[\w.$]+(?:Exception|Error|Throwable)\b'
+      scope: invalid.illegal.log
+    - match: '^\s+at\s+'
+      scope: entity.name.function.log
+    - match: '^\s+\.\.\.\s+\d+\s+more\b'
+      scope: comment.log
+
+    - match: 'https?://[^\s]+'
+      scope: markup.underline.link.log
+    - match: '"[^"]*"'
+      scope: string.quoted.double.log
+    - match: '''[^'']*'''
+      scope: string.quoted.single.log

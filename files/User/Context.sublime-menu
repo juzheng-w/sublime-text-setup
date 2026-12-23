@@ -1,0 +1,16 @@
+[
+    { "caption": "-", "id": "format_tools" },
+    { "command": "pretty_json", "caption": "格式化 JSON" },
+    { "command": "un_pretty_json", "caption": "压缩 JSON" },
+    { "command": "sql_beautifier", "caption": "格式化 SQL" },
+    { "caption": "-" },
+    {
+        "command": "markdown_preview",
+        "args": { "parser": "markdown", "target": "browser" },
+        "caption": "预览 Markdown"
+    },
+    {
+        "command": "save_markdown_html",
+        "caption": "保存为 HTML（同目录同名）"
+    }
+]

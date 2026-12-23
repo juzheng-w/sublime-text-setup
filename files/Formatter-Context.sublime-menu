@@ -1,0 +1,12 @@
+[
+    {
+        "caption": "Formatter",
+        "id": "formatter",
+        "children": [
+            { "caption": "格式化当前文件", "command": "auto_format_file" },
+            { "caption": "-" },
+            { "caption": "JSON", "command": "pretty_json" },
+            { "caption": "SQL", "command": "sql_beautifier" }
+        ]
+    }
+]

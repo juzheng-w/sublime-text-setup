@@ -1,0 +1,5 @@
+{
+    "parser": "markdown",
+    "enabled_parsers": ["markdown"],
+    "browser": "default"
+}

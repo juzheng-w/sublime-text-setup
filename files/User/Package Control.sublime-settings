@@ -1,0 +1,29 @@
+{
+    "channels": [
+        "https://packagecontrol.github.io/channel/channel_v4.json",
+        "https://packagecontrol.io/channel_v3.json"
+    ],
+    "auto_upgrade": false,
+    "install_missing": true,
+    "submit_usage": false,
+    "installed_packages": [
+        "A File Icon",
+        "BracketHighlighter",
+        "ChineseLocalizations",
+        "ConvertToUTF8",
+        "Dockerfile Syntax Highlighting",
+        "Formatter",
+        "GitGutter",
+        "IMESupport",
+        "LSP",
+        "LSP-json",
+        "LSP-lemminx",
+        "LSP-yaml",
+        "MarkdownPreview",
+        "Package Control",
+        "Pretty JSON",
+        "SideBarEnhancements",
+        "SqlBeautifier",
+        "Terminus",
+    ],
+}

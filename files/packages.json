@@ -1,0 +1,95 @@
+{
+    "packages": [
+        {
+            "name": "Pretty JSON",
+            "url": "https://github.com/dzhibas/SublimePrettyJson.git"
+        },
+        {
+            "name": "LSP",
+            "url": "https://github.com/sublimelsp/LSP.git"
+        },
+        {
+            "name": "LSP-json",
+            "url": "https://github.com/sublimelsp/LSP-json.git"
+        },
+        {
+            "name": "LSP-yaml",
+            "url": "https://github.com/sublimelsp/LSP-yaml.git"
+        },
+        {
+            "name": "LSP-lemminx",
+            "url": "https://github.com/sublimelsp/LSP-lemminx.git"
+        },
+        {
+            "name": "BracketHighlighter",
+            "url": "https://github.com/facelessuser/BracketHighlighter.git"
+        },
+        {
+            "name": "A File Icon",
+            "url": "https://github.com/SublimeText/AFileIcon.git"
+        },
+        {
+            "name": "GitGutter",
+            "url": "https://github.com/jisaacks/GitGutter.git"
+        },
+        {
+            "name": "SideBarEnhancements",
+            "url": "https://github.com/titoBouzout/SideBarEnhancements.git"
+        },
+        {
+            "name": "IMESupport",
+            "url": "https://github.com/chikatoike/IMESupport.git"
+        },
+        {
+            "name": "ConvertToUTF8",
+            "url": "https://github.com/seanliang/ConvertToUTF8.git"
+        },
+        {
+            "name": "SqlBeautifier",
+            "url": "https://github.com/zsong/SqlBeautifier.git"
+        },
+        {
+            "name": "Dockerfile Syntax Highlighting",
+            "url": "https://github.com/asbjornenge/Docker.tmbundle.git"
+        },
+        {
+            "name": "Terminus",
+            "url": "https://github.com/randy3k/Terminus.git"
+        },
+        {
+            "name": "Formatter",
+            "url": "https://github.com/bitst0rm-pub/Formatter.git"
+        },
+        {
+            "name": "ChineseLocalizations",
+            "url": "https://github.com/rexdf/ChineseLocalization.git",
+            "branch": "st3"
+        },
+        {
+            "name": "MarkdownPreview",
+            "url": "https://github.com/facelessuser/MarkdownPreview.git",
+            "branch": "st4-3.2.0"
+        }
+    ],
+    "libraries": [
+        "bracex",
+        "mdpopups",
+        "orjson",
+        "sublime_aio",
+        "typing-extensions",
+        "wcmatch",
+        "websockets",
+        "lsp_utils",
+        "sublime_lib",
+        "pyte",
+        "pywinpty",
+        "wcwidth",
+        "charset-normalizer",
+        "backrefs",
+        "Markdown",
+        "pygments",
+        "MarkupSafe",
+        "pyyaml",
+        "pymdown-extensions"
+    ]
+}
