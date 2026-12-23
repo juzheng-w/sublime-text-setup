@@ -7,8 +7,8 @@
 *.sublime-syntax linguist-detectable=false
 
 # 安装脚本：Windows 自带 PowerShell 和批处理
-*.ps1 linguist-language=PowerShell
-*.bat linguist-language=Batchfile
+*.ps1 linguist-language=PowerShell linguist-detectable
+*.bat linguist-language=Batchfile linguist-detectable
 
-# Sublime 插件脚本，由编辑器内置环境运行，安装不需要本机 Python
-files/User/*.py linguist-language=Python
+# Sublime 插件脚本由编辑器内置环境运行，不代表本仓库安装语言
+files/User/*.py linguist-vendored
