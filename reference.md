@@ -1,5 +1,7 @@
 # Sublime 改造参考
 
+面向 Windows 的 Sublime Text 4 Java 后端环境。安装使用 Windows 自带的 PowerShell 和 curl，不需要本机 Python 和 Git。`files/User` 里的 `.py` 是 Sublime 插件脚本，由编辑器自己运行。
+
 ## 目录
 
 | 用途 | Windows 路径 |

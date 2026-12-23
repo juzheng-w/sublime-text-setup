@@ -1,6 +1,8 @@
 # Sublime Java 后端环境
 
-一套给 Windows 用的 Sublime Text 4 配置。装好后可以直接当 Java 后端编辑器使用。
+面向 Windows 的 Sublime Text 4 Java 后端环境：中文界面、JSON/SQL 格式化、日志高亮、Markdown 预览。
+
+本机只需先装 Sublime Text 4。安装使用 Windows 自带的 PowerShell 和 curl，不需要另装 Python 或 Git。
 
 别人拿到仓库后，不用看脚本细节，按下面做即可。
 
@@ -78,5 +80,6 @@ powershell -NoProfile -ExecutionPolicy Bypass -File scripts\install.ps1 -Force
 ## 说明
 
 - 当前面向 Windows 10 / 11
+- 安装不需要本机 Python。仓库里如果看到 `.py`，那是 Sublime 插件脚本，由编辑器自己运行
 - 安装失败时，把 `安装.bat` 窗口里的报错发给维护人
 - 更细的维护说明见 [使用说明.md](使用说明.md)、[规范.md](规范.md)

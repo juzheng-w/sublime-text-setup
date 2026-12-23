@@ -2,8 +2,9 @@
 name: sublime-java-setup
 description: >-
   把 Windows 上的 Sublime Text 4 改造成 Java 后端常用环境：中文界面、JSON/SQL 格式化、
-  日志高亮、Markdown 预览、LSP。适用于用户说换电脑、重装 Sublime、安装 Sublime 插件、
+  日志高亮、Markdown 预览。适用于用户说换电脑、重装 Sublime、安装 Sublime 插件、
   JSON 格式化、中文界面、日志高亮、预览 Markdown、按 sublime-java-setup 改造时。
+  安装只需 Sublime Text 4，不需要本机 Python 或 Git。
 ---
 
 # Sublime Java 后端环境改造
@@ -22,7 +23,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File scripts/install.ps1
 powershell -NoProfile -ExecutionPolicy Bypass -File scripts/verify.ps1
 ```
 
-安装不再依赖本机 Python 和 Git。旧的 `scripts/install.py`、`scripts/verify.py` 仅作备用。
+安装使用 Windows 自带的 PowerShell 和 curl，不需要本机 Python 和 Git。`files/User` 里的 `.py` 是 Sublime 插件脚本，由编辑器自己运行。
 
 3. 验证通过后再告诉用户：中文菜单、JSON 右键格式化、`.log` / `.sql` / `.java` 高亮是否可用。
 

@@ -1,0 +1,14 @@
+# 文档和配置不参与 GitHub 语言统计
+*.md linguist-documentation
+*.json linguist-detectable=false
+*.sublime-settings linguist-detectable=false
+*.sublime-keymap linguist-detectable=false
+*.sublime-menu linguist-detectable=false
+*.sublime-syntax linguist-detectable=false
+
+# 安装脚本：Windows 自带 PowerShell 和批处理
+*.ps1 linguist-language=PowerShell
+*.bat linguist-language=Batchfile
+
+# Sublime 插件脚本，由编辑器内置环境运行，安装不需要本机 Python
+files/User/*.py linguist-language=Python
