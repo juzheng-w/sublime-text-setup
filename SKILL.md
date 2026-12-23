@@ -18,9 +18,11 @@ description: >-
 2. 进入本 skill 目录，执行：
 
 ```bash
-python scripts/install.py
-python scripts/verify.py
+powershell -NoProfile -ExecutionPolicy Bypass -File scripts/install.ps1
+powershell -NoProfile -ExecutionPolicy Bypass -File scripts/verify.ps1
 ```
+
+安装不再依赖本机 Python 和 Git。旧的 `scripts/install.py`、`scripts/verify.py` 仅作备用。
 
 3. 验证通过后再告诉用户：中文菜单、JSON 右键格式化、`.log` / `.sql` / `.java` 高亮是否可用。
 
@@ -39,13 +41,13 @@ python scripts/verify.py
 
 - 只改 Sublime 配置目录和插件，不改业务项目代码
 - 已存在的插件目录和用户配置默认跳过，升级或重跑都不得覆盖个人改动
-- 只有用户明确要求恢复标准配置时，才加 `--force`
+- 只有用户明确要求恢复标准配置时，才加 `-Force`
 - 不要安装 `Log Highlight`：当前 Sublime 插件 Python 已去掉 `plistlib.load/dump`
 - 不要安装 `LSP-jdtls`，除非本机 JDK **>= 25**。JDK 8 / 17 / 21 都不够
 - 插件名用当前真实名称：`LSP-lemminx`（不是 `LSP-xml`），`SqlBeautifier`（不是 `SQLBeautifier`）
 - Markdown 预览安装 `MarkdownPreview`，并固定 `st4-3.2.0`。不要装旧的 revolunet `Markdown Preview`
 - 国内网络按 [reference.md](reference.md) 的备用地址重试，不要卡在 GitHub 直连
-- 安装结束后必须跑 `python scripts/verify.py`，失败就修到通过
+- 安装结束后必须跑 `scripts/verify.ps1`，失败就修到通过
 
 ## 换电脑怎么带
 
@@ -59,7 +61,7 @@ python scripts/verify.py
 
 ## 验收
 
-`verify.py` 至少检查：
+`verify.ps1` 至少检查：
 
 - Package Control 已安装
 - 清单里的插件目录都在

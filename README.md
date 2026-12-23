@@ -6,27 +6,24 @@
 
 ## 先安装这些
 
-1. [Sublime Text 4](https://www.sublimetext.com/)
-2. [Python 3.9+](https://www.python.org/downloads/)，安装时勾选加入 PATH
-3. [Git](https://git-scm.com/download/win)
+只需要先装 [Sublime Text 4](https://www.sublimetext.com/)。
 
-Windows 一般自带 curl。
+不需要安装 Python，也不需要安装 Git。安装脚本使用 Windows 自带的 PowerShell 和 curl。
 
 ## 安装
+
+1. 打开仓库页面，点 **Code -> Download ZIP**，解压
+2. 双击 `安装.bat`
+3. 看到「验证通过」就完成
+
+如果电脑已经有 Git，也可以：
 
 ```bash
 git clone https://github.com/juzheng-w/sublime-java-setup.git
 cd sublime-java-setup
 ```
 
-然后双击 `安装.bat`。看到「验证通过」就完成。
-
-也可以手动执行：
-
-```bash
-python scripts/install.py
-python scripts/verify.py
-```
+然后再双击 `安装.bat`。
 
 ## 装好后能用什么
 
@@ -49,7 +46,11 @@ python scripts/verify.py
 
 - Sublime 升级后，个人配置仍在 `%APPDATA%\Sublime Text\Packages\User`
 - 再次运行安装时，已有用户配置会保留，只补缺失项
-- 只有要恢复标准配置时，才执行 `python scripts/install.py --force`
+- 只有要恢复标准配置时，才执行：
+
+```bash
+powershell -NoProfile -ExecutionPolicy Bypass -File scripts\install.ps1 -Force
+```
 
 字号、主题可以自己改。
 

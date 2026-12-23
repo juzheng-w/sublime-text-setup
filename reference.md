@@ -26,9 +26,9 @@
    - `https://packages.sublimetext.com/channel_v4.json`
    - `https://ghproxy.net/https://raw.githubusercontent.com/packagecontrol/channel/main/channel_v4.json`
 3. 插件仓库
-   - 先 `git clone --depth 1 https://ghproxy.net/<github-url>`
-   - 失败再直连 GitHub
-   - `ChineseLocalizations` 必须加 `-b st3`
+   - 先下载 `https://ghproxy.net/<github-url>/archive/refs/heads/<ref>.zip`
+   - 失败再试标签包 `/archive/refs/tags/<ref>.zip`，再直连 GitHub
+   - `ChineseLocalizations` 固定 `st3`，`MarkdownPreview` 固定 `st4-3.2.0`
 
 `packagecontrol.sublimehq.com` 经常 DNS 失败。GitHub 直连经常超时，优先 IPv4 和 ghproxy。
 

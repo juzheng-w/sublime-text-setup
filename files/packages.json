@@ -63,12 +63,14 @@
         {
             "name": "ChineseLocalizations",
             "url": "https://github.com/rexdf/ChineseLocalization.git",
-            "branch": "st3"
+            "branch": "st3",
+            "ref": "st3"
         },
         {
             "name": "MarkdownPreview",
             "url": "https://github.com/facelessuser/MarkdownPreview.git",
-            "branch": "st4-3.2.0"
+            "branch": "st4-3.2.0",
+            "ref": "st4-3.2.0"
         }
     ],
     "libraries": [
