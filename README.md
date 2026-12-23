@@ -2,28 +2,51 @@
 
 面向 Windows 的 Sublime Text 4 Java 后端环境：中文界面、JSON/SQL 格式化、日志高亮、Markdown 预览。
 
-本机只需先装 Sublime Text 4。安装使用 Windows 自带的 PowerShell 和 curl，不需要另装 Python 或 Git。
-
-别人拿到仓库后，不用看脚本细节，按下面做即可。
+本机只需先装 Sublime Text 4。别人拿到仓库后，不用看脚本细节，按下面做即可。
 
 ## 这次优化了什么
 
 相对刚装好的 Sublime Text，这套环境主要补了这些能力：
 
-| 优化点 | 装好后的效果 |
-| --- | --- |
-| 安装更简单 | 只需要先装 Sublime Text 4。下载 ZIP 后双击 `安装.bat` 即可，不用另装 Python，也不用另装 Git |
-| 中文界面 | 菜单变成中文，例如「文件(F)」 |
-| JSON 更好用 | 保存时自动美化；粘贴或打开压缩 JSON 会自动展开；右键可格式化或压缩 |
-| SQL 格式化 | 右键「格式化 SQL」 |
-| 日志高亮 | 打开 `.log` 后，ERROR、WARN、INFO、时间戳、Java 堆栈颜色不同 |
-| 代码高亮 | Java、SQL、XML、YAML、Dockerfile 可直接识别 |
-| Markdown | 可在浏览器预览；也可保存为同目录同名 HTML，保存后弹出完整路径 |
-| 中文输入 | 候选框跟随光标，打开 GBK 文件不容易乱码 |
-| 升级安全 | Sublime 升级、再次安装，都不会覆盖你改过的字号、主题等个人配置 |
-| 国内网络 | 插件优先走备用下载地址，减少 GitHub 直连失败 |
+| 能力 | 插件 | 装好后的效果 |
+| --- | --- | --- |
+| 中文界面 | `ChineseLocalizations` | 菜单变成中文，例如「文件(F)」 |
+| JSON 更好用 | `Pretty JSON` | 保存时自动美化；粘贴或打开压缩 JSON 会自动展开；右键可格式化或压缩 |
+| SQL 格式化 | `SqlBeautifier` | 右键「格式化 SQL」 |
+| 日志高亮 | 用户语法「日志」 | 打开 `.log` 后，ERROR、WARN、INFO、时间戳、Java 堆栈颜色不同 |
+| 代码高亮 | 自带，Dockerfile 用 `Dockerfile Syntax Highlighting` | Java、SQL、XML、YAML、Dockerfile 可直接识别 |
+| Markdown | `MarkdownPreview` | 可在浏览器预览；也可保存为同目录同名 HTML，保存后弹出完整路径 |
+| 中文输入 | `IMESupport` | 候选框跟随光标 |
+| 打开 GBK | `ConvertToUTF8` | 打开 GBK 文件不容易乱码 |
+| XML / YAML | `LSP-lemminx`、`LSP-yaml` | `pom.xml`、MyBatis XML、YAML 有提示 |
+| 终端 | `Terminus` | `Ctrl+Alt+T` 在当前目录打开终端 |
+| 升级安全 | — | Sublime 升级、再次安装，都不会覆盖你改过的字号、主题等个人配置 |
+| 国内网络 | — | 插件优先走备用下载地址，减少 GitHub 直连失败 |
 
-本机 JDK 低于 25 时，不会安装 Java 语言服务。这不影响上面这些日常编辑能力。
+日志高亮用用户目录里的「日志」语法，不要装 `Log Highlight`。本机 JDK 低于 25 时，不会安装 Java 语言服务。这不影响上面这些日常编辑能力。
+
+## 主要插件
+
+安装脚本会装 Package Control，以及：
+
+| 插件 | 用途 |
+| --- | --- |
+| `ChineseLocalizations` | 中文界面，固定 `st3` 分支 |
+| `Pretty JSON` | JSON 格式化、压缩、保存时处理 |
+| `SqlBeautifier` | SQL 格式化 |
+| `MarkdownPreview` | Markdown 预览，固定 `st4-3.2.0` |
+| `IMESupport` | 中文输入时候选框跟随光标 |
+| `ConvertToUTF8` | 打开 GBK 文件避免乱码 |
+| `LSP` / `LSP-json` / `LSP-yaml` / `LSP-lemminx` | JSON、YAML、XML 提示 |
+| `BracketHighlighter` | 括号配对高亮 |
+| `A File Icon` | 文件图标 |
+| `GitGutter` | 显示增删改 |
+| `SideBarEnhancements` | 侧边栏增强 |
+| `Dockerfile Syntax Highlighting` | Dockerfile 高亮 |
+| `Terminus` | 编辑器内终端 |
+| `Formatter` | 通用格式化 |
+
+完整清单见 [规范.md](规范.md)。
 
 ## 先安装这些
 
@@ -50,8 +73,8 @@ cd sublime-java-setup
 
 ## 装好后怎么用
 
-- 中文菜单
-- 右键：格式化 JSON、压缩 JSON、格式化 SQL、预览 Markdown、保存为 HTML
+- 中文菜单（`ChineseLocalizations`）
+- 右键：格式化 JSON、压缩 JSON（`Pretty JSON`）、格式化 SQL（`SqlBeautifier`）、预览 Markdown、保存为 HTML（`MarkdownPreview`）
 - 打开 `.log`、`.java`、`.sql` 会高亮
 - 打开 `.md` 后可预览，或保存为同目录同名 HTML
 
@@ -80,6 +103,5 @@ powershell -NoProfile -ExecutionPolicy Bypass -File scripts\install.ps1 -Force
 ## 说明
 
 - 当前面向 Windows 10 / 11
-- 安装不需要本机 Python。仓库里如果看到 `.py`，那是 Sublime 插件脚本，由编辑器自己运行
 - 安装失败时，把 `安装.bat` 窗口里的报错发给维护人
 - 更细的维护说明见 [使用说明.md](使用说明.md)、[规范.md](规范.md)

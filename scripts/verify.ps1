@@ -1,4 +1,4 @@
-﻿# 用 PowerShell 检查 Sublime 环境是否安装完成，不依赖 Python。
+﻿# 用 PowerShell 检查 Sublime 环境是否安装完成。
 $ErrorActionPreference = "Stop"
 $SkillDir = Split-Path -Parent $PSScriptRoot
 $PackagesJson = Join-Path $SkillDir "files\packages.json"

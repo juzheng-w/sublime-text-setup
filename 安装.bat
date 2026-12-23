@@ -27,7 +27,6 @@ if not exist "C:\Program Files\Sublime Text\sublime_text.exe" (
 )
 
 echo 开始安装，过程中会关闭并重新打开 Sublime...
-echo 不需要安装 Python，也不需要安装 Git。
 echo.
 powershell -NoProfile -ExecutionPolicy Bypass -File "scripts\install.ps1"
 if errorlevel 1 (

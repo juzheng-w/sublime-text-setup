@@ -1,4 +1,4 @@
-﻿# 用 Windows 自带的 PowerShell 和 curl 安装 Sublime 环境，不依赖 Python 和 Git。
+﻿# 用 Windows 自带的 PowerShell 和 curl 安装 Sublime 环境。
 param(
     [switch]$Force,
     [switch]$NoRestart

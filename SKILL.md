@@ -1,10 +1,11 @@
 ---
 name: sublime-java-setup
 description: >-
-  把 Windows 上的 Sublime Text 4 改造成 Java 后端常用环境：中文界面、JSON/SQL 格式化、
-  日志高亮、Markdown 预览。适用于用户说换电脑、重装 Sublime、安装 Sublime 插件、
-  JSON 格式化、中文界面、日志高亮、预览 Markdown、按 sublime-java-setup 改造时。
-  安装只需 Sublime Text 4，不需要本机 Python 或 Git。
+  把 Windows 上的 Sublime Text 4 改造成 Java 后端常用环境：中文界面（ChineseLocalizations）、
+  JSON/SQL 格式化（Pretty JSON、SqlBeautifier）、日志高亮、Markdown 预览（MarkdownPreview）。
+  适用于用户说换电脑、重装 Sublime、安装 Sublime 插件、JSON 格式化、中文界面、
+  日志高亮、预览 Markdown、按 sublime-java-setup 改造时。
+  安装只需先装好 Sublime Text 4。
 ---
 
 # Sublime Java 后端环境改造
@@ -23,7 +24,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File scripts/install.ps1
 powershell -NoProfile -ExecutionPolicy Bypass -File scripts/verify.ps1
 ```
 
-安装使用 Windows 自带的 PowerShell 和 curl，不需要本机 Python 和 Git。`files/User` 里的 `.py` 是 Sublime 插件脚本，由编辑器自己运行。
+安装使用 Windows 自带的 PowerShell 和 curl。
 
 3. 验证通过后再告诉用户：中文菜单、JSON 右键格式化、`.log` / `.sql` / `.java` 高亮是否可用。
 
@@ -32,10 +33,11 @@ powershell -NoProfile -ExecutionPolicy Bypass -File scripts/verify.ps1
 ## 改造结果
 
 - 界面中文：`ChineseLocalizations` + `Localization.sublime-settings` 的 `ZH_CN`
-- JSON：保存时美化、粘贴/打开压缩 JSON 自动格式化、右键「格式化 JSON / 压缩 JSON」
-- SQL：右键「格式化 SQL」
-- 高亮：自带 Java / SQL / XML / YAML / Dockerfile；日志用 `files/User/日志.sublime-syntax`
-- Markdown：右键「预览 Markdown」或 `Ctrl+Alt+P` 用浏览器预览；右键「保存为 HTML（同目录同名）」或 `Ctrl+Alt+S` 存盘，保存后弹出完整路径
+- JSON：`Pretty JSON`，保存时美化、粘贴/打开压缩 JSON 自动格式化、右键「格式化 JSON / 压缩 JSON」
+- SQL：`SqlBeautifier`，右键「格式化 SQL」
+- 高亮：自带 Java / SQL / XML / YAML；Dockerfile 用 `Dockerfile Syntax Highlighting`；日志用 `files/User/日志.sublime-syntax`，不要装 `Log Highlight`
+- Markdown：`MarkdownPreview`，右键「预览 Markdown」或 `Ctrl+Alt+P` 用浏览器预览；右键「保存为 HTML（同目录同名）」或 `Ctrl+Alt+S` 存盘，保存后弹出完整路径
+- 中文输入：`IMESupport`；打开 GBK：`ConvertToUTF8`
 - 快捷键：`Ctrl+Alt+J` 格式化 JSON，`Ctrl+Alt+M` 压缩 JSON，`Ctrl+Alt+T` 打开终端，`Ctrl+Alt+P` 预览 Markdown，`Ctrl+Alt+S` 保存为 HTML
 
 ## 执行规则
