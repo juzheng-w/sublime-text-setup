@@ -1,6 +1,10 @@
-# Sublime Java 后端环境
+# Sublime Text 4（Java 后端日常用）
 
-面向 Windows 的 Sublime Text 4 Java 后端环境：中文界面、JSON/SQL 格式化、日志高亮、Markdown 预览。
+给 Windows 上写 Java 后端用的 Sublime Text 4 配置。
+
+和 Java 直接有关的是：`.java` 高亮、日志里的 Java 堆栈高亮、`pom.xml` / MyBatis XML 提示。中文界面、JSON/SQL 格式化、Markdown 预览是日常编辑能力，不专属于 Java。
+
+这不是 Java IDE。本机 JDK 低于 25 时不会装 Java 语言服务。
 
 本机只需先装 Sublime Text 4。别人拿到仓库后，不用看脚本细节，按下面做即可。
 
@@ -23,7 +27,7 @@
 | 升级安全 | — | Sublime 升级、再次安装，都不会覆盖你改过的字号、主题等个人配置 |
 | 国内网络 | — | 插件优先走备用下载地址，减少 GitHub 直连失败 |
 
-日志高亮用用户目录里的「日志」语法，不要装 `Log Highlight`。本机 JDK 低于 25 时，不会安装 Java 语言服务。这不影响上面这些日常编辑能力。
+日志高亮用用户目录里的「日志」语法，不要装 `Log Highlight`。
 
 ## 主要插件
 
